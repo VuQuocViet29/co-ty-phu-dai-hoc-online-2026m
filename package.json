@@ -1,0 +1,13 @@
+{
+  "name": "co-ty-phu-dai-hoc",
+  "version": "0.2.0",
+  "description": "Engine luật chơi Cờ tỷ phú đại học (chạy một máy, dùng để cân bằng game)",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "sim": "node src/sim.js",
+    "demo": "node src/demo.js",
+    "start": "node server/server.js"
+  },
+  "engines": { "node": ">=18" }
+}
